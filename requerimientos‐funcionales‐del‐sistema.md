@@ -1,4 +1,4 @@
-### Requerimientos Funcionales del Sistema:
+## Requerimientos Funcionales del Sistema:
 
 **Clientes (Crítico)**:
    - Permitir el acceso y la gestión de los datos personales de los clientes.
