@@ -1,1 +1,3 @@
-Welcome to the Disenio wiki!
+### Documentación del sistema de **compañía de productos alimenticios**
+
+[Requerimientos funcionales y atributos de calidad](requerimientos-atributos)
